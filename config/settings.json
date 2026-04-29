@@ -1,0 +1,6 @@
+{
+  "hotkey": "fn",
+  "mode": "hold",
+  "backend_url": "http://localhost:8000",
+  "min_recording_seconds": 0.3
+}

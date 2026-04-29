@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+client/.venv/
+
+# uv
+.uv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables
+.env
+.env.local
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Docker — model weights are downloaded at runtime into named volumes, never committed
+# docker-compose.override.yml is local only if you create one
+
+# Logs
+*.log
+/tmp/
+
+# Audio temp files
+*.wav
+*.mp3

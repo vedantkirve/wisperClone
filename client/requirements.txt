@@ -1,0 +1,12 @@
+pystray>=0.19.5
+pynput>=1.7.7
+sounddevice>=0.4.7
+soundfile>=0.12.1
+numpy>=1.26.0
+pyperclip>=1.8.2
+httpx>=0.27.0
+Pillow>=10.0.0
+
+# Windows only — pystray needs this for system tray support on Windows
+# Ignored automatically on macOS/Linux by pip
+pywin32>=306; sys_platform == "win32"
